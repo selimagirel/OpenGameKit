@@ -95,17 +95,3 @@ node bin/ogk.mjs init ./gamekit.json --name "My Game" --style duskward --engine 
 node bin/ogk.mjs build ./gamekit.json
 node bin/ogk.mjs validate ./assets/generated
 ```
-
----
-
-## 5. Deploying to Vercel
-
-Run:
-
-```sh
-npm run build:vercel
-```
-
-This compiles a 100% static bundle into `dist-vercel/` and writes **`opengamekit-vercel.zip`**.
-- **Option A (GitHub → Vercel):** Import the GitHub repository in Vercel. `vercel.json` automatically executes `node scripts/build-vercel.ts` and deploys `dist-vercel/`.
-- **Option B (Direct Static Upload):** Extract `opengamekit-vercel.zip` and deploy its contents to Vercel (`npx vercel deploy dist-vercel --prod`) or any static CDN.

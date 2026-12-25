@@ -7,7 +7,7 @@ Open-source game development tools for humans and AI agents.
 
 **223 verified presets · 4 deterministic studios · 15 shared palettes · 7 AI agent skills · Zero cloud API keys**
 
-[Getting Started](#quick-start) · [Usage Guide](docs/GUIDE.md) · [Use with AI Agents](#use-with-ai-agents) · [CLI & SDK](#command-line-interface-ogk) · [Deploy on Vercel](#deploy-on-vercel) · [Architecture Audit](docs/ARCHITECTURE_AUDIT.md)
+[Getting Started](#quick-start) · [Usage Guide](docs/GUIDE.md) · [Use with AI Agents](#use-with-ai-agents) · [CLI & SDK](#command-line-interface-ogk) · [Architecture Audit](docs/ARCHITECTURE_AUDIT.md)
 
 ![OpenGameKit Split-Pane Workbench showcasing Onyx and Samurai Slash in Dark Mode](docs/screenshots/workbench-dark.png)
 
@@ -148,15 +148,6 @@ await kit.export({
   output: './assets/generated'
 });
 ```
-
----
-
-## Deploy on Vercel
-
-OpenGameKit includes a zero-backend static builder (`scripts/build-vercel.ts`) and [`vercel.json`](vercel.json):
-
-1. **Import from GitHub on Vercel:** Push this repository and import it in Vercel — [`vercel.json`](vercel.json) runs `node scripts/build-vercel.ts` and publishes `dist-vercel/` automatically with zero external packages or environment variables.
-2. **Prebuilt Static ZIP (`opengamekit-vercel.zip`):** Run `npm run build:vercel` to produce `dist-vercel/` and `opengamekit-vercel.zip`, ready to upload directly to any static host.
 
 See the complete step-by-step **[User & Agent Guide](docs/GUIDE.md)** for customization workflows, palette styles, and Godot / Phaser / Canvas / Unity integration recipes.
 
