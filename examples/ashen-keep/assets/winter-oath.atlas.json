@@ -1,0 +1,144 @@
+{
+  "frames": {
+    "winter-oath_00.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 56,
+      "phase": 0.0625,
+      "anchor": {
+        "x": 32,
+        "y": 32
+      }
+    },
+    "winter-oath_01.png": {
+      "frame": {
+        "x": 64,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 56,
+      "phase": 0.1875,
+      "anchor": {
+        "x": 32,
+        "y": 32
+      }
+    },
+    "winter-oath_02.png": {
+      "frame": {
+        "x": 128,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 56,
+      "phase": 0.3125,
+      "anchor": {
+        "x": 32,
+        "y": 32
+      }
+    },
+    "winter-oath_03.png": {
+      "frame": {
+        "x": 0,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 56,
+      "phase": 0.4375,
+      "anchor": {
+        "x": 32,
+        "y": 32
+      }
+    },
+    "winter-oath_04.png": {
+      "frame": {
+        "x": 64,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 56,
+      "phase": 0.5625,
+      "anchor": {
+        "x": 32,
+        "y": 32
+      }
+    },
+    "winter-oath_05.png": {
+      "frame": {
+        "x": 128,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 56,
+      "phase": 0.6875,
+      "anchor": {
+        "x": 32,
+        "y": 32
+      }
+    },
+    "winter-oath_06.png": {
+      "frame": {
+        "x": 0,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 56,
+      "phase": 0.8125,
+      "anchor": {
+        "x": 32,
+        "y": 32
+      }
+    },
+    "winter-oath_07.png": {
+      "frame": {
+        "x": 64,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 56,
+      "phase": 0.9375,
+      "anchor": {
+        "x": 32,
+        "y": 32
+      }
+    }
+  },
+  "meta": {
+    "app": "OpenGameKit (@opengamekit/fx)",
+    "version": "0.1.0",
+    "assetId": "openfx:armory/winter-oath",
+    "image": "winter-oath.png",
+    "size": {
+      "w": 192,
+      "h": 192
+    },
+    "frameSize": {
+      "w": 64,
+      "h": 64
+    },
+    "fps": 18,
+    "contactFrame": 2,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "frameTags": [
+      {
+        "name": "winter-oath",
+        "from": 0,
+        "to": 7,
+        "direction": "forward"
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "generator": "@opengamekit/sprites",
+  "version": "0.1.0",
+  "assetId": "opensprite:character/sky",
+  "style": "duskward",
+  "clips": [
+    "idle",
+    "walk"
+  ],
+  "framesPerClip": 8,
+  "fps": 12,
+  "frameSize": 64,
+  "direction": "right"
+}

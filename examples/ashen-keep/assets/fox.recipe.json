@@ -1,0 +1,15 @@
+{
+  "generator": "@opengamekit/sprites",
+  "version": "0.1.0",
+  "assetId": "opensprite:character/fox",
+  "style": "duskward",
+  "clips": [
+    "idle",
+    "run",
+    "pounce"
+  ],
+  "framesPerClip": 8,
+  "fps": 14,
+  "frameSize": 64,
+  "direction": "right"
+}

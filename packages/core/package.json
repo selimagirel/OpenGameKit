@@ -1,0 +1,12 @@
+{
+  "name": "@opengamekit/core",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./png": "./src/png.ts",
+    "./prng": "./src/prng.ts",
+    "./portable-canvas": "./src/portable-canvas.ts"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "sound": "Cloud Hop",
+  "assetId": "opensfx:movement/cloud-hop",
+  "style": "duskward",
+  "seed": 3053221350,
+  "p": {
+    "pitch": 0,
+    "speed": 100,
+    "bend": 0,
+    "attack": 0,
+    "tail": 100,
+    "punch": 0,
+    "width": 0,
+    "pulse": 100,
+    "bass": 100,
+    "noise": 100,
+    "grain": 0,
+    "short": 0,
+    "arp": 0,
+    "vib": 0,
+    "warmth": 54,
+    "echo": 12
+  },
+  "locks": []
+}

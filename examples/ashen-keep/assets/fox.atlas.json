@@ -1,0 +1,1230 @@
+{
+  "frames": {
+    "fox_idle_00.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "idle",
+      "index": 0,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 34
+        },
+        "head": {
+          "x": 56,
+          "y": 29
+        },
+        "chest": {
+          "x": 49,
+          "y": 33
+        },
+        "hand-left": {
+          "x": 50,
+          "y": 46
+        },
+        "hand-right": {
+          "x": 52,
+          "y": 46
+        },
+        "weapon-grip": {
+          "x": 56,
+          "y": 29
+        },
+        "weapon-tip": {
+          "x": 62,
+          "y": 29
+        },
+        "foot-left": {
+          "x": 31,
+          "y": 45
+        },
+        "foot-right": {
+          "x": 33,
+          "y": 45
+        }
+      }
+    },
+    "fox_idle_01.png": {
+      "frame": {
+        "x": 64,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "idle",
+      "index": 1,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 34
+        },
+        "head": {
+          "x": 56,
+          "y": 30
+        },
+        "chest": {
+          "x": 49,
+          "y": 34
+        },
+        "hand-left": {
+          "x": 50,
+          "y": 46
+        },
+        "hand-right": {
+          "x": 52,
+          "y": 46
+        },
+        "weapon-grip": {
+          "x": 56,
+          "y": 30
+        },
+        "weapon-tip": {
+          "x": 62,
+          "y": 30
+        },
+        "foot-left": {
+          "x": 31,
+          "y": 45
+        },
+        "foot-right": {
+          "x": 33,
+          "y": 45
+        }
+      }
+    },
+    "fox_idle_02.png": {
+      "frame": {
+        "x": 128,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "idle",
+      "index": 2,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 35
+        },
+        "head": {
+          "x": 56,
+          "y": 31
+        },
+        "chest": {
+          "x": 50,
+          "y": 34
+        },
+        "hand-left": {
+          "x": 51,
+          "y": 45
+        },
+        "hand-right": {
+          "x": 52,
+          "y": 45
+        },
+        "weapon-grip": {
+          "x": 56,
+          "y": 31
+        },
+        "weapon-tip": {
+          "x": 62,
+          "y": 31
+        },
+        "foot-left": {
+          "x": 32,
+          "y": 46
+        },
+        "foot-right": {
+          "x": 34,
+          "y": 46
+        }
+      }
+    },
+    "fox_idle_03.png": {
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "idle",
+      "index": 3,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 34
+        },
+        "head": {
+          "x": 56,
+          "y": 31
+        },
+        "chest": {
+          "x": 50,
+          "y": 34
+        },
+        "hand-left": {
+          "x": 51,
+          "y": 45
+        },
+        "hand-right": {
+          "x": 52,
+          "y": 45
+        },
+        "weapon-grip": {
+          "x": 56,
+          "y": 31
+        },
+        "weapon-tip": {
+          "x": 62,
+          "y": 31
+        },
+        "foot-left": {
+          "x": 32,
+          "y": 46
+        },
+        "foot-right": {
+          "x": 34,
+          "y": 46
+        }
+      }
+    },
+    "fox_idle_04.png": {
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "idle",
+      "index": 4,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 34
+        },
+        "head": {
+          "x": 56,
+          "y": 31
+        },
+        "chest": {
+          "x": 50,
+          "y": 34
+        },
+        "hand-left": {
+          "x": 51,
+          "y": 45
+        },
+        "hand-right": {
+          "x": 52,
+          "y": 45
+        },
+        "weapon-grip": {
+          "x": 56,
+          "y": 31
+        },
+        "weapon-tip": {
+          "x": 62,
+          "y": 31
+        },
+        "foot-left": {
+          "x": 32,
+          "y": 46
+        },
+        "foot-right": {
+          "x": 34,
+          "y": 46
+        }
+      }
+    },
+    "fox_idle_05.png": {
+      "frame": {
+        "x": 320,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "idle",
+      "index": 5,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 34
+        },
+        "head": {
+          "x": 56,
+          "y": 30
+        },
+        "chest": {
+          "x": 50,
+          "y": 33
+        },
+        "hand-left": {
+          "x": 51,
+          "y": 45
+        },
+        "hand-right": {
+          "x": 52,
+          "y": 45
+        },
+        "weapon-grip": {
+          "x": 56,
+          "y": 30
+        },
+        "weapon-tip": {
+          "x": 62,
+          "y": 30
+        },
+        "foot-left": {
+          "x": 32,
+          "y": 46
+        },
+        "foot-right": {
+          "x": 34,
+          "y": 46
+        }
+      }
+    },
+    "fox_idle_06.png": {
+      "frame": {
+        "x": 384,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "idle",
+      "index": 6,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 34
+        },
+        "head": {
+          "x": 56,
+          "y": 29
+        },
+        "chest": {
+          "x": 49,
+          "y": 33
+        },
+        "hand-left": {
+          "x": 50,
+          "y": 46
+        },
+        "hand-right": {
+          "x": 52,
+          "y": 46
+        },
+        "weapon-grip": {
+          "x": 56,
+          "y": 29
+        },
+        "weapon-tip": {
+          "x": 62,
+          "y": 29
+        },
+        "foot-left": {
+          "x": 31,
+          "y": 45
+        },
+        "foot-right": {
+          "x": 33,
+          "y": 45
+        }
+      }
+    },
+    "fox_idle_07.png": {
+      "frame": {
+        "x": 448,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "idle",
+      "index": 7,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 34
+        },
+        "head": {
+          "x": 56,
+          "y": 29
+        },
+        "chest": {
+          "x": 49,
+          "y": 33
+        },
+        "hand-left": {
+          "x": 50,
+          "y": 46
+        },
+        "hand-right": {
+          "x": 52,
+          "y": 46
+        },
+        "weapon-grip": {
+          "x": 56,
+          "y": 29
+        },
+        "weapon-tip": {
+          "x": 62,
+          "y": 29
+        },
+        "foot-left": {
+          "x": 31,
+          "y": 45
+        },
+        "foot-right": {
+          "x": 33,
+          "y": 45
+        }
+      }
+    },
+    "fox_run_00.png": {
+      "frame": {
+        "x": 0,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "run",
+      "index": 0,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 34
+        },
+        "head": {
+          "x": 56,
+          "y": 29
+        },
+        "chest": {
+          "x": 49,
+          "y": 33
+        },
+        "hand-left": {
+          "x": 44,
+          "y": 42
+        },
+        "hand-right": {
+          "x": 44,
+          "y": 44
+        },
+        "weapon-grip": {
+          "x": 56,
+          "y": 29
+        },
+        "weapon-tip": {
+          "x": 62,
+          "y": 29
+        },
+        "foot-left": {
+          "x": 35,
+          "y": 45
+        },
+        "foot-right": {
+          "x": 40,
+          "y": 44
+        }
+      }
+    },
+    "fox_run_01.png": {
+      "frame": {
+        "x": 64,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "run",
+      "index": 1,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 35
+        },
+        "head": {
+          "x": 56,
+          "y": 29
+        },
+        "chest": {
+          "x": 49,
+          "y": 33
+        },
+        "hand-left": {
+          "x": 50,
+          "y": 41
+        },
+        "hand-right": {
+          "x": 45,
+          "y": 41
+        },
+        "weapon-grip": {
+          "x": 56,
+          "y": 29
+        },
+        "weapon-tip": {
+          "x": 62,
+          "y": 29
+        },
+        "foot-left": {
+          "x": 29,
+          "y": 45
+        },
+        "foot-right": {
+          "x": 35,
+          "y": 45
+        }
+      }
+    },
+    "fox_run_02.png": {
+      "frame": {
+        "x": 128,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "run",
+      "index": 2,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 32
+        },
+        "head": {
+          "x": 56,
+          "y": 26
+        },
+        "chest": {
+          "x": 49,
+          "y": 30
+        },
+        "hand-left": {
+          "x": 57,
+          "y": 40
+        },
+        "hand-right": {
+          "x": 53,
+          "y": 40
+        },
+        "weapon-grip": {
+          "x": 56,
+          "y": 26
+        },
+        "weapon-tip": {
+          "x": 62,
+          "y": 26
+        },
+        "foot-left": {
+          "x": 22,
+          "y": 43
+        },
+        "foot-right": {
+          "x": 29,
+          "y": 45
+        }
+      }
+    },
+    "fox_run_03.png": {
+      "frame": {
+        "x": 192,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "run",
+      "index": 3,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 30
+        },
+        "head": {
+          "x": 56,
+          "y": 27
+        },
+        "chest": {
+          "x": 50,
+          "y": 30
+        },
+        "hand-left": {
+          "x": 59,
+          "y": 41
+        },
+        "hand-right": {
+          "x": 60,
+          "y": 39
+        },
+        "weapon-grip": {
+          "x": 56,
+          "y": 27
+        },
+        "weapon-tip": {
+          "x": 62,
+          "y": 27
+        },
+        "foot-left": {
+          "x": 19,
+          "y": 42
+        },
+        "foot-right": {
+          "x": 24,
+          "y": 43
+        }
+      }
+    },
+    "fox_run_04.png": {
+      "frame": {
+        "x": 256,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "run",
+      "index": 4,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 31
+        },
+        "head": {
+          "x": 56,
+          "y": 30
+        },
+        "chest": {
+          "x": 49,
+          "y": 33
+        },
+        "hand-left": {
+          "x": 57,
+          "y": 44
+        },
+        "hand-right": {
+          "x": 62,
+          "y": 42
+        },
+        "weapon-grip": {
+          "x": 56,
+          "y": 30
+        },
+        "weapon-tip": {
+          "x": 62,
+          "y": 30
+        },
+        "foot-left": {
+          "x": 22,
+          "y": 42
+        },
+        "foot-right": {
+          "x": 21,
+          "y": 42
+        }
+      }
+    },
+    "fox_run_05.png": {
+      "frame": {
+        "x": 320,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "run",
+      "index": 5,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 32
+        },
+        "head": {
+          "x": 56,
+          "y": 30
+        },
+        "chest": {
+          "x": 49,
+          "y": 33
+        },
+        "hand-left": {
+          "x": 53,
+          "y": 45
+        },
+        "hand-right": {
+          "x": 58,
+          "y": 45
+        },
+        "weapon-grip": {
+          "x": 56,
+          "y": 30
+        },
+        "weapon-tip": {
+          "x": 62,
+          "y": 30
+        },
+        "foot-left": {
+          "x": 30,
+          "y": 42
+        },
+        "foot-right": {
+          "x": 25,
+          "y": 42
+        }
+      }
+    },
+    "fox_run_06.png": {
+      "frame": {
+        "x": 384,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "run",
+      "index": 6,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 34
+        },
+        "head": {
+          "x": 56,
+          "y": 29
+        },
+        "chest": {
+          "x": 49,
+          "y": 33
+        },
+        "hand-left": {
+          "x": 48,
+          "y": 46
+        },
+        "hand-right": {
+          "x": 53,
+          "y": 46
+        },
+        "weapon-grip": {
+          "x": 56,
+          "y": 29
+        },
+        "weapon-tip": {
+          "x": 62,
+          "y": 29
+        },
+        "foot-left": {
+          "x": 36,
+          "y": 42
+        },
+        "foot-right": {
+          "x": 33,
+          "y": 41
+        }
+      }
+    },
+    "fox_run_07.png": {
+      "frame": {
+        "x": 448,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "run",
+      "index": 7,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 35
+        },
+        "head": {
+          "x": 56,
+          "y": 29
+        },
+        "chest": {
+          "x": 49,
+          "y": 33
+        },
+        "hand-left": {
+          "x": 43,
+          "y": 44
+        },
+        "hand-right": {
+          "x": 48,
+          "y": 46
+        },
+        "weapon-grip": {
+          "x": 56,
+          "y": 29
+        },
+        "weapon-tip": {
+          "x": 62,
+          "y": 29
+        },
+        "foot-left": {
+          "x": 37,
+          "y": 44
+        },
+        "foot-right": {
+          "x": 38,
+          "y": 42
+        }
+      }
+    },
+    "fox_pounce_00.png": {
+      "frame": {
+        "x": 0,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "pounce",
+      "index": 0,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 34
+        },
+        "head": {
+          "x": 56,
+          "y": 29
+        },
+        "chest": {
+          "x": 49,
+          "y": 33
+        },
+        "hand-left": {
+          "x": 50,
+          "y": 46
+        },
+        "hand-right": {
+          "x": 52,
+          "y": 46
+        },
+        "weapon-grip": {
+          "x": 56,
+          "y": 29
+        },
+        "weapon-tip": {
+          "x": 62,
+          "y": 29
+        },
+        "foot-left": {
+          "x": 31,
+          "y": 45
+        },
+        "foot-right": {
+          "x": 33,
+          "y": 45
+        }
+      }
+    },
+    "fox_pounce_01.png": {
+      "frame": {
+        "x": 64,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "pounce",
+      "index": 1,
+      "sockets": {
+        "root": {
+          "x": 29,
+          "y": 37
+        },
+        "head": {
+          "x": 54,
+          "y": 34
+        },
+        "chest": {
+          "x": 47,
+          "y": 37
+        },
+        "hand-left": {
+          "x": 48,
+          "y": 45
+        },
+        "hand-right": {
+          "x": 50,
+          "y": 45
+        },
+        "weapon-grip": {
+          "x": 54,
+          "y": 34
+        },
+        "weapon-tip": {
+          "x": 60,
+          "y": 34
+        },
+        "foot-left": {
+          "x": 29,
+          "y": 46
+        },
+        "foot-right": {
+          "x": 31,
+          "y": 46
+        }
+      }
+    },
+    "fox_pounce_02.png": {
+      "frame": {
+        "x": 128,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "pounce",
+      "index": 2,
+      "sockets": {
+        "root": {
+          "x": 30,
+          "y": 33
+        },
+        "head": {
+          "x": 55,
+          "y": 31
+        },
+        "chest": {
+          "x": 48,
+          "y": 34
+        },
+        "hand-left": {
+          "x": 50,
+          "y": 43
+        },
+        "hand-right": {
+          "x": 52,
+          "y": 43
+        },
+        "weapon-grip": {
+          "x": 55,
+          "y": 31
+        },
+        "weapon-tip": {
+          "x": 61,
+          "y": 31
+        },
+        "foot-left": {
+          "x": 29,
+          "y": 44
+        },
+        "foot-right": {
+          "x": 31,
+          "y": 45
+        }
+      }
+    },
+    "fox_pounce_03.png": {
+      "frame": {
+        "x": 192,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "pounce",
+      "index": 3,
+      "sockets": {
+        "root": {
+          "x": 36,
+          "y": 29
+        },
+        "head": {
+          "x": 60,
+          "y": 26
+        },
+        "chest": {
+          "x": 54,
+          "y": 30
+        },
+        "hand-left": {
+          "x": 59,
+          "y": 35
+        },
+        "hand-right": {
+          "x": 63,
+          "y": 36
+        },
+        "weapon-grip": {
+          "x": 60,
+          "y": 26
+        },
+        "weapon-tip": {
+          "x": 66,
+          "y": 26
+        },
+        "foot-left": {
+          "x": 31,
+          "y": 39
+        },
+        "foot-right": {
+          "x": 31,
+          "y": 39
+        }
+      }
+    },
+    "fox_pounce_04.png": {
+      "frame": {
+        "x": 256,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "pounce",
+      "index": 4,
+      "sockets": {
+        "root": {
+          "x": 39,
+          "y": 27
+        },
+        "head": {
+          "x": 64,
+          "y": 20
+        },
+        "chest": {
+          "x": 57,
+          "y": 24
+        },
+        "hand-left": {
+          "x": 64,
+          "y": 33
+        },
+        "hand-right": {
+          "x": 68,
+          "y": 34
+        },
+        "weapon-grip": {
+          "x": 64,
+          "y": 20
+        },
+        "weapon-tip": {
+          "x": 70,
+          "y": 20
+        },
+        "foot-left": {
+          "x": 33,
+          "y": 35
+        },
+        "foot-right": {
+          "x": 32,
+          "y": 36
+        }
+      }
+    },
+    "fox_pounce_05.png": {
+      "frame": {
+        "x": 320,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "pounce",
+      "index": 5,
+      "sockets": {
+        "root": {
+          "x": 37,
+          "y": 28
+        },
+        "head": {
+          "x": 62,
+          "y": 20
+        },
+        "chest": {
+          "x": 55,
+          "y": 24
+        },
+        "hand-left": {
+          "x": 59,
+          "y": 38
+        },
+        "hand-right": {
+          "x": 63,
+          "y": 38
+        },
+        "weapon-grip": {
+          "x": 62,
+          "y": 20
+        },
+        "weapon-tip": {
+          "x": 68,
+          "y": 20
+        },
+        "foot-left": {
+          "x": 34,
+          "y": 37
+        },
+        "foot-right": {
+          "x": 33,
+          "y": 38
+        }
+      }
+    },
+    "fox_pounce_06.png": {
+      "frame": {
+        "x": 384,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "pounce",
+      "index": 6,
+      "sockets": {
+        "root": {
+          "x": 35,
+          "y": 36
+        },
+        "head": {
+          "x": 60,
+          "y": 33
+        },
+        "chest": {
+          "x": 54,
+          "y": 36
+        },
+        "hand-left": {
+          "x": 55,
+          "y": 45
+        },
+        "hand-right": {
+          "x": 57,
+          "y": 45
+        },
+        "weapon-grip": {
+          "x": 60,
+          "y": 33
+        },
+        "weapon-tip": {
+          "x": 66,
+          "y": 33
+        },
+        "foot-left": {
+          "x": 35,
+          "y": 45
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 45
+        }
+      }
+    },
+    "fox_pounce_07.png": {
+      "frame": {
+        "x": 448,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 71,
+      "clip": "pounce",
+      "index": 7,
+      "sockets": {
+        "root": {
+          "x": 33,
+          "y": 35
+        },
+        "head": {
+          "x": 58,
+          "y": 30
+        },
+        "chest": {
+          "x": 51,
+          "y": 34
+        },
+        "hand-left": {
+          "x": 52,
+          "y": 46
+        },
+        "hand-right": {
+          "x": 54,
+          "y": 46
+        },
+        "weapon-grip": {
+          "x": 58,
+          "y": 30
+        },
+        "weapon-tip": {
+          "x": 64,
+          "y": 30
+        },
+        "foot-left": {
+          "x": 33,
+          "y": 45
+        },
+        "foot-right": {
+          "x": 35,
+          "y": 45
+        }
+      }
+    }
+  },
+  "meta": {
+    "app": "OpenGameKit (@opengamekit/sprites)",
+    "version": "0.1.0",
+    "assetId": "opensprite:character/fox",
+    "image": "fox-sheet.png",
+    "size": {
+      "w": 512,
+      "h": 192
+    },
+    "frameSize": {
+      "w": 64,
+      "h": 64
+    },
+    "fps": 14,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.9
+    },
+    "sockets": [
+      "root",
+      "head",
+      "chest",
+      "hand-left",
+      "hand-right",
+      "weapon-grip",
+      "weapon-tip",
+      "foot-left",
+      "foot-right"
+    ],
+    "frameTags": [
+      {
+        "name": "idle",
+        "from": 0,
+        "to": 7,
+        "direction": "forward"
+      },
+      {
+        "name": "run",
+        "from": 8,
+        "to": 15,
+        "direction": "forward"
+      },
+      {
+        "name": "pounce",
+        "from": 16,
+        "to": 23,
+        "direction": "forward"
+      }
+    ]
+  }
+}

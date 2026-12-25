@@ -1,0 +1,832 @@
+{
+  "frames": {
+    "sky_idle_00.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "idle",
+      "index": 0,
+      "sockets": {
+        "root": {
+          "x": 32,
+          "y": 58
+        },
+        "head": {
+          "x": 32,
+          "y": 14
+        },
+        "chest": {
+          "x": 32,
+          "y": 31
+        },
+        "hand-left": {
+          "x": 22,
+          "y": 33
+        },
+        "hand-right": {
+          "x": 44,
+          "y": 32
+        },
+        "weapon-grip": {
+          "x": 45,
+          "y": 32
+        },
+        "weapon-tip": {
+          "x": 56,
+          "y": 23
+        },
+        "foot-left": {
+          "x": 27,
+          "y": 58
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 58
+        }
+      }
+    },
+    "sky_idle_01.png": {
+      "frame": {
+        "x": 64,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "idle",
+      "index": 1,
+      "sockets": {
+        "root": {
+          "x": 32,
+          "y": 58
+        },
+        "head": {
+          "x": 32,
+          "y": 14
+        },
+        "chest": {
+          "x": 32,
+          "y": 31
+        },
+        "hand-left": {
+          "x": 22,
+          "y": 33
+        },
+        "hand-right": {
+          "x": 44,
+          "y": 32
+        },
+        "weapon-grip": {
+          "x": 45,
+          "y": 32
+        },
+        "weapon-tip": {
+          "x": 56,
+          "y": 23
+        },
+        "foot-left": {
+          "x": 27,
+          "y": 58
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 58
+        }
+      }
+    },
+    "sky_idle_02.png": {
+      "frame": {
+        "x": 128,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "idle",
+      "index": 2,
+      "sockets": {
+        "root": {
+          "x": 32,
+          "y": 58
+        },
+        "head": {
+          "x": 32,
+          "y": 14
+        },
+        "chest": {
+          "x": 32,
+          "y": 31
+        },
+        "hand-left": {
+          "x": 22,
+          "y": 33
+        },
+        "hand-right": {
+          "x": 44,
+          "y": 32
+        },
+        "weapon-grip": {
+          "x": 45,
+          "y": 32
+        },
+        "weapon-tip": {
+          "x": 56,
+          "y": 23
+        },
+        "foot-left": {
+          "x": 27,
+          "y": 58
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 58
+        }
+      }
+    },
+    "sky_idle_03.png": {
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "idle",
+      "index": 3,
+      "sockets": {
+        "root": {
+          "x": 32,
+          "y": 58
+        },
+        "head": {
+          "x": 32,
+          "y": 14
+        },
+        "chest": {
+          "x": 32,
+          "y": 31
+        },
+        "hand-left": {
+          "x": 22,
+          "y": 33
+        },
+        "hand-right": {
+          "x": 44,
+          "y": 32
+        },
+        "weapon-grip": {
+          "x": 45,
+          "y": 32
+        },
+        "weapon-tip": {
+          "x": 56,
+          "y": 23
+        },
+        "foot-left": {
+          "x": 27,
+          "y": 58
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 58
+        }
+      }
+    },
+    "sky_idle_04.png": {
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "idle",
+      "index": 4,
+      "sockets": {
+        "root": {
+          "x": 32,
+          "y": 58
+        },
+        "head": {
+          "x": 32,
+          "y": 14
+        },
+        "chest": {
+          "x": 32,
+          "y": 31
+        },
+        "hand-left": {
+          "x": 22,
+          "y": 33
+        },
+        "hand-right": {
+          "x": 44,
+          "y": 32
+        },
+        "weapon-grip": {
+          "x": 45,
+          "y": 32
+        },
+        "weapon-tip": {
+          "x": 56,
+          "y": 23
+        },
+        "foot-left": {
+          "x": 27,
+          "y": 58
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 58
+        }
+      }
+    },
+    "sky_idle_05.png": {
+      "frame": {
+        "x": 320,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "idle",
+      "index": 5,
+      "sockets": {
+        "root": {
+          "x": 32,
+          "y": 58
+        },
+        "head": {
+          "x": 32,
+          "y": 14
+        },
+        "chest": {
+          "x": 32,
+          "y": 31
+        },
+        "hand-left": {
+          "x": 22,
+          "y": 33
+        },
+        "hand-right": {
+          "x": 44,
+          "y": 32
+        },
+        "weapon-grip": {
+          "x": 45,
+          "y": 32
+        },
+        "weapon-tip": {
+          "x": 56,
+          "y": 23
+        },
+        "foot-left": {
+          "x": 27,
+          "y": 58
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 58
+        }
+      }
+    },
+    "sky_idle_06.png": {
+      "frame": {
+        "x": 384,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "idle",
+      "index": 6,
+      "sockets": {
+        "root": {
+          "x": 32,
+          "y": 58
+        },
+        "head": {
+          "x": 32,
+          "y": 14
+        },
+        "chest": {
+          "x": 32,
+          "y": 31
+        },
+        "hand-left": {
+          "x": 22,
+          "y": 33
+        },
+        "hand-right": {
+          "x": 44,
+          "y": 32
+        },
+        "weapon-grip": {
+          "x": 45,
+          "y": 32
+        },
+        "weapon-tip": {
+          "x": 56,
+          "y": 23
+        },
+        "foot-left": {
+          "x": 27,
+          "y": 58
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 58
+        }
+      }
+    },
+    "sky_idle_07.png": {
+      "frame": {
+        "x": 448,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "idle",
+      "index": 7,
+      "sockets": {
+        "root": {
+          "x": 32,
+          "y": 58
+        },
+        "head": {
+          "x": 32,
+          "y": 14
+        },
+        "chest": {
+          "x": 32,
+          "y": 31
+        },
+        "hand-left": {
+          "x": 22,
+          "y": 33
+        },
+        "hand-right": {
+          "x": 44,
+          "y": 32
+        },
+        "weapon-grip": {
+          "x": 45,
+          "y": 32
+        },
+        "weapon-tip": {
+          "x": 56,
+          "y": 23
+        },
+        "foot-left": {
+          "x": 27,
+          "y": 58
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 58
+        }
+      }
+    },
+    "sky_walk_00.png": {
+      "frame": {
+        "x": 0,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "walk",
+      "index": 0,
+      "sockets": {
+        "root": {
+          "x": 32,
+          "y": 58
+        },
+        "head": {
+          "x": 32,
+          "y": 14
+        },
+        "chest": {
+          "x": 32,
+          "y": 31
+        },
+        "hand-left": {
+          "x": 22,
+          "y": 33
+        },
+        "hand-right": {
+          "x": 44,
+          "y": 32
+        },
+        "weapon-grip": {
+          "x": 45,
+          "y": 32
+        },
+        "weapon-tip": {
+          "x": 56,
+          "y": 23
+        },
+        "foot-left": {
+          "x": 27,
+          "y": 58
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 58
+        }
+      }
+    },
+    "sky_walk_01.png": {
+      "frame": {
+        "x": 64,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "walk",
+      "index": 1,
+      "sockets": {
+        "root": {
+          "x": 32,
+          "y": 58
+        },
+        "head": {
+          "x": 32,
+          "y": 14
+        },
+        "chest": {
+          "x": 32,
+          "y": 31
+        },
+        "hand-left": {
+          "x": 22,
+          "y": 33
+        },
+        "hand-right": {
+          "x": 44,
+          "y": 32
+        },
+        "weapon-grip": {
+          "x": 45,
+          "y": 32
+        },
+        "weapon-tip": {
+          "x": 56,
+          "y": 23
+        },
+        "foot-left": {
+          "x": 27,
+          "y": 58
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 58
+        }
+      }
+    },
+    "sky_walk_02.png": {
+      "frame": {
+        "x": 128,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "walk",
+      "index": 2,
+      "sockets": {
+        "root": {
+          "x": 32,
+          "y": 58
+        },
+        "head": {
+          "x": 32,
+          "y": 14
+        },
+        "chest": {
+          "x": 32,
+          "y": 31
+        },
+        "hand-left": {
+          "x": 22,
+          "y": 33
+        },
+        "hand-right": {
+          "x": 44,
+          "y": 32
+        },
+        "weapon-grip": {
+          "x": 45,
+          "y": 32
+        },
+        "weapon-tip": {
+          "x": 56,
+          "y": 23
+        },
+        "foot-left": {
+          "x": 27,
+          "y": 58
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 58
+        }
+      }
+    },
+    "sky_walk_03.png": {
+      "frame": {
+        "x": 192,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "walk",
+      "index": 3,
+      "sockets": {
+        "root": {
+          "x": 32,
+          "y": 58
+        },
+        "head": {
+          "x": 32,
+          "y": 14
+        },
+        "chest": {
+          "x": 32,
+          "y": 31
+        },
+        "hand-left": {
+          "x": 22,
+          "y": 33
+        },
+        "hand-right": {
+          "x": 44,
+          "y": 32
+        },
+        "weapon-grip": {
+          "x": 45,
+          "y": 32
+        },
+        "weapon-tip": {
+          "x": 56,
+          "y": 23
+        },
+        "foot-left": {
+          "x": 27,
+          "y": 58
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 58
+        }
+      }
+    },
+    "sky_walk_04.png": {
+      "frame": {
+        "x": 256,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "walk",
+      "index": 4,
+      "sockets": {
+        "root": {
+          "x": 32,
+          "y": 58
+        },
+        "head": {
+          "x": 32,
+          "y": 14
+        },
+        "chest": {
+          "x": 32,
+          "y": 31
+        },
+        "hand-left": {
+          "x": 22,
+          "y": 33
+        },
+        "hand-right": {
+          "x": 44,
+          "y": 32
+        },
+        "weapon-grip": {
+          "x": 45,
+          "y": 32
+        },
+        "weapon-tip": {
+          "x": 56,
+          "y": 23
+        },
+        "foot-left": {
+          "x": 27,
+          "y": 58
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 58
+        }
+      }
+    },
+    "sky_walk_05.png": {
+      "frame": {
+        "x": 320,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "walk",
+      "index": 5,
+      "sockets": {
+        "root": {
+          "x": 32,
+          "y": 58
+        },
+        "head": {
+          "x": 32,
+          "y": 14
+        },
+        "chest": {
+          "x": 32,
+          "y": 31
+        },
+        "hand-left": {
+          "x": 22,
+          "y": 33
+        },
+        "hand-right": {
+          "x": 44,
+          "y": 32
+        },
+        "weapon-grip": {
+          "x": 45,
+          "y": 32
+        },
+        "weapon-tip": {
+          "x": 56,
+          "y": 23
+        },
+        "foot-left": {
+          "x": 27,
+          "y": 58
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 58
+        }
+      }
+    },
+    "sky_walk_06.png": {
+      "frame": {
+        "x": 384,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "walk",
+      "index": 6,
+      "sockets": {
+        "root": {
+          "x": 32,
+          "y": 58
+        },
+        "head": {
+          "x": 32,
+          "y": 14
+        },
+        "chest": {
+          "x": 32,
+          "y": 31
+        },
+        "hand-left": {
+          "x": 22,
+          "y": 33
+        },
+        "hand-right": {
+          "x": 44,
+          "y": 32
+        },
+        "weapon-grip": {
+          "x": 45,
+          "y": 32
+        },
+        "weapon-tip": {
+          "x": 56,
+          "y": 23
+        },
+        "foot-left": {
+          "x": 27,
+          "y": 58
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 58
+        }
+      }
+    },
+    "sky_walk_07.png": {
+      "frame": {
+        "x": 448,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "walk",
+      "index": 7,
+      "sockets": {
+        "root": {
+          "x": 32,
+          "y": 58
+        },
+        "head": {
+          "x": 32,
+          "y": 14
+        },
+        "chest": {
+          "x": 32,
+          "y": 31
+        },
+        "hand-left": {
+          "x": 22,
+          "y": 33
+        },
+        "hand-right": {
+          "x": 44,
+          "y": 32
+        },
+        "weapon-grip": {
+          "x": 45,
+          "y": 32
+        },
+        "weapon-tip": {
+          "x": 56,
+          "y": 23
+        },
+        "foot-left": {
+          "x": 27,
+          "y": 58
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 58
+        }
+      }
+    }
+  },
+  "meta": {
+    "app": "OpenGameKit (@opengamekit/sprites)",
+    "version": "0.1.0",
+    "assetId": "opensprite:character/sky",
+    "image": "sky-sheet.png",
+    "size": {
+      "w": 512,
+      "h": 128
+    },
+    "frameSize": {
+      "w": 64,
+      "h": 64
+    },
+    "fps": 12,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.9
+    },
+    "sockets": [
+      "root",
+      "head",
+      "chest",
+      "hand-left",
+      "hand-right",
+      "weapon-grip",
+      "weapon-tip",
+      "foot-left",
+      "foot-right"
+    ],
+    "frameTags": [
+      {
+        "name": "idle",
+        "from": 0,
+        "to": 7,
+        "direction": "forward"
+      },
+      {
+        "name": "walk",
+        "from": 8,
+        "to": 15,
+        "direction": "forward"
+      }
+    ]
+  }
+}

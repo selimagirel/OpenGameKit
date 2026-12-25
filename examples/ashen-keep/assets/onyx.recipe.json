@@ -1,0 +1,17 @@
+{
+  "generator": "@opengamekit/sprites",
+  "version": "0.1.0",
+  "assetId": "opensprite:character/onyx",
+  "style": "duskward",
+  "clips": [
+    "idle",
+    "walk",
+    "jump",
+    "attack",
+    "hurt"
+  ],
+  "framesPerClip": 8,
+  "fps": 12,
+  "frameSize": 64,
+  "direction": "right"
+}

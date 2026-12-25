@@ -1,0 +1,213 @@
+{
+  "generator": "OpenGameKit",
+  "version": "0.1.0",
+  "engine": "canvas",
+  "pixelPerfect": {
+    "nearestNeighbor": true,
+    "integerScaling": true
+  },
+  "assets": [
+    {
+      "id": "opentile:level/platformer",
+      "kind": "level",
+      "slug": "platformer",
+      "tiles": "platformer-tiles.png",
+      "levelJson": "platformer.level.json",
+      "tiled": "platformer.tmj",
+      "width": 36,
+      "height": 18,
+      "tileSize": 16,
+      "solvable": true
+    },
+    {
+      "id": "opensprite:character/onyx",
+      "kind": "sprite",
+      "slug": "onyx",
+      "image": "onyx-sheet.png",
+      "atlas": "onyx.atlas.json",
+      "frameSize": [
+        64,
+        64
+      ],
+      "clips": [
+        "idle",
+        "walk",
+        "jump",
+        "attack",
+        "hurt"
+      ],
+      "fps": 12
+    },
+    {
+      "id": "opensprite:character/sky",
+      "kind": "sprite",
+      "slug": "sky",
+      "image": "sky-sheet.png",
+      "atlas": "sky.atlas.json",
+      "frameSize": [
+        64,
+        64
+      ],
+      "clips": [
+        "idle",
+        "walk"
+      ],
+      "fps": 12
+    },
+    {
+      "id": "opensprite:character/fox",
+      "kind": "sprite",
+      "slug": "fox",
+      "image": "fox-sheet.png",
+      "atlas": "fox.atlas.json",
+      "frameSize": [
+        64,
+        64
+      ],
+      "clips": [
+        "idle",
+        "run",
+        "pounce"
+      ],
+      "fps": 14
+    },
+    {
+      "id": "openfx:armory/winter-oath",
+      "kind": "fx",
+      "slug": "winter-oath",
+      "image": "winter-oath.png",
+      "atlas": "winter-oath.atlas.json",
+      "frameSize": [
+        64,
+        64
+      ],
+      "frames": 8,
+      "fps": 18,
+      "columns": 3,
+      "contactFrame": 2
+    },
+    {
+      "id": "openfx:attack/samurai-slash",
+      "kind": "fx",
+      "slug": "samurai-slash",
+      "image": "samurai-slash.png",
+      "atlas": "samurai-slash.atlas.json",
+      "frameSize": [
+        128,
+        128
+      ],
+      "frames": 12,
+      "fps": 24,
+      "columns": 4,
+      "contactFrame": 4
+    },
+    {
+      "id": "openfx:astral/solar-flare",
+      "kind": "fx",
+      "slug": "solar-flare",
+      "image": "solar-flare.png",
+      "atlas": "solar-flare.atlas.json",
+      "frameSize": [
+        96,
+        96
+      ],
+      "frames": 10,
+      "fps": 24,
+      "columns": 4,
+      "contactFrame": 4
+    },
+    {
+      "id": "openfx:ui/coin-collect",
+      "kind": "fx",
+      "slug": "coin-collect",
+      "image": "coin-collect.png",
+      "atlas": "coin-collect.atlas.json",
+      "frameSize": [
+        64,
+        64
+      ],
+      "frames": 10,
+      "fps": 24,
+      "columns": 4,
+      "contactFrame": 3
+    },
+    {
+      "id": "openfx:hud/health-bar",
+      "kind": "fx",
+      "slug": "health-bar",
+      "image": "health-bar.png",
+      "atlas": "health-bar.atlas.json",
+      "frameSize": [
+        128,
+        128
+      ],
+      "frames": 4,
+      "fps": 24,
+      "columns": 2,
+      "contactFrame": 2
+    },
+    {
+      "id": "openfx:screen/guild-satchel",
+      "kind": "fx",
+      "slug": "guild-satchel",
+      "image": "guild-satchel.png",
+      "atlas": "guild-satchel.atlas.json",
+      "frameSize": [
+        320,
+        180
+      ],
+      "frames": 1,
+      "fps": 12,
+      "columns": 1,
+      "contactFrame": 0
+    },
+    {
+      "id": "opensfx:combat/moonblade",
+      "kind": "sfx",
+      "slug": "moonblade",
+      "audio": "moonblade.wav",
+      "duration": 0.51,
+      "sampleRate": 48000
+    },
+    {
+      "id": "opensfx:combat/heavy-crit",
+      "kind": "sfx",
+      "slug": "heavy-crit",
+      "audio": "heavy-crit.wav",
+      "duration": 0.76,
+      "sampleRate": 48000
+    },
+    {
+      "id": "opensfx:movement/cloud-hop",
+      "kind": "sfx",
+      "slug": "cloud-hop",
+      "audio": "cloud-hop.wav",
+      "duration": 0.51,
+      "sampleRate": 48000
+    },
+    {
+      "id": "opensfx:movement/stone-step",
+      "kind": "sfx",
+      "slug": "stone-step",
+      "audio": "stone-step.wav",
+      "duration": 0.443,
+      "sampleRate": 48000
+    },
+    {
+      "id": "opensfx:pickups/star-coin",
+      "kind": "sfx",
+      "slug": "star-coin",
+      "audio": "star-coin.wav",
+      "duration": 0.61,
+      "sampleRate": 48000
+    },
+    {
+      "id": "opensfx:interface/menu-open",
+      "kind": "sfx",
+      "slug": "menu-open",
+      "audio": "menu-open.wav",
+      "duration": 0.56,
+      "sampleRate": 48000
+    }
+  ]
+}

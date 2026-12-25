@@ -1,0 +1,9 @@
+{
+  "name": "@opengamekit/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "ogk": "../../bin/ogk.mjs"
+  },
+  "main": "./src/index.ts"
+}

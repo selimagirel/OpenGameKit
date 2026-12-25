@@ -1,0 +1,1628 @@
+{
+  "frames": {
+    "ember-wraith_idle_00.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "idle",
+      "index": 0,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 54
+        },
+        "head": {
+          "x": 31,
+          "y": 25
+        },
+        "chest": {
+          "x": 31,
+          "y": 36
+        },
+        "hand-left": {
+          "x": 27,
+          "y": 41
+        },
+        "hand-right": {
+          "x": 40,
+          "y": 31
+        },
+        "weapon-grip": {
+          "x": 41,
+          "y": 31
+        },
+        "weapon-tip": {
+          "x": 54,
+          "y": 24
+        },
+        "foot-left": {
+          "x": 29,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 33,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_idle_01.png": {
+      "frame": {
+        "x": 64,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "idle",
+      "index": 1,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 54
+        },
+        "head": {
+          "x": 31,
+          "y": 26
+        },
+        "chest": {
+          "x": 31,
+          "y": 37
+        },
+        "hand-left": {
+          "x": 27,
+          "y": 42
+        },
+        "hand-right": {
+          "x": 40,
+          "y": 32
+        },
+        "weapon-grip": {
+          "x": 41,
+          "y": 32
+        },
+        "weapon-tip": {
+          "x": 54,
+          "y": 26
+        },
+        "foot-left": {
+          "x": 29,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 33,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_idle_02.png": {
+      "frame": {
+        "x": 128,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "idle",
+      "index": 2,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 54
+        },
+        "head": {
+          "x": 31,
+          "y": 26
+        },
+        "chest": {
+          "x": 31,
+          "y": 37
+        },
+        "hand-left": {
+          "x": 27,
+          "y": 42
+        },
+        "hand-right": {
+          "x": 40,
+          "y": 32
+        },
+        "weapon-grip": {
+          "x": 41,
+          "y": 32
+        },
+        "weapon-tip": {
+          "x": 54,
+          "y": 27
+        },
+        "foot-left": {
+          "x": 29,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 33,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_idle_03.png": {
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "idle",
+      "index": 3,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 54
+        },
+        "head": {
+          "x": 31,
+          "y": 26
+        },
+        "chest": {
+          "x": 31,
+          "y": 37
+        },
+        "hand-left": {
+          "x": 27,
+          "y": 42
+        },
+        "hand-right": {
+          "x": 40,
+          "y": 32
+        },
+        "weapon-grip": {
+          "x": 41,
+          "y": 32
+        },
+        "weapon-tip": {
+          "x": 54,
+          "y": 26
+        },
+        "foot-left": {
+          "x": 29,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 33,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_idle_04.png": {
+      "frame": {
+        "x": 256,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "idle",
+      "index": 4,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 54
+        },
+        "head": {
+          "x": 31,
+          "y": 25
+        },
+        "chest": {
+          "x": 31,
+          "y": 36
+        },
+        "hand-left": {
+          "x": 27,
+          "y": 41
+        },
+        "hand-right": {
+          "x": 40,
+          "y": 31
+        },
+        "weapon-grip": {
+          "x": 41,
+          "y": 31
+        },
+        "weapon-tip": {
+          "x": 54,
+          "y": 24
+        },
+        "foot-left": {
+          "x": 29,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 33,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_idle_05.png": {
+      "frame": {
+        "x": 320,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "idle",
+      "index": 5,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 54
+        },
+        "head": {
+          "x": 31,
+          "y": 24
+        },
+        "chest": {
+          "x": 31,
+          "y": 35
+        },
+        "hand-left": {
+          "x": 27,
+          "y": 40
+        },
+        "hand-right": {
+          "x": 40,
+          "y": 30
+        },
+        "weapon-grip": {
+          "x": 41,
+          "y": 30
+        },
+        "weapon-tip": {
+          "x": 53,
+          "y": 23
+        },
+        "foot-left": {
+          "x": 29,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 33,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_idle_06.png": {
+      "frame": {
+        "x": 384,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "idle",
+      "index": 6,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 54
+        },
+        "head": {
+          "x": 31,
+          "y": 24
+        },
+        "chest": {
+          "x": 31,
+          "y": 35
+        },
+        "hand-left": {
+          "x": 27,
+          "y": 40
+        },
+        "hand-right": {
+          "x": 40,
+          "y": 29
+        },
+        "weapon-grip": {
+          "x": 41,
+          "y": 29
+        },
+        "weapon-tip": {
+          "x": 53,
+          "y": 21
+        },
+        "foot-left": {
+          "x": 29,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 33,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_idle_07.png": {
+      "frame": {
+        "x": 448,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "idle",
+      "index": 7,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 54
+        },
+        "head": {
+          "x": 31,
+          "y": 24
+        },
+        "chest": {
+          "x": 31,
+          "y": 35
+        },
+        "hand-left": {
+          "x": 27,
+          "y": 40
+        },
+        "hand-right": {
+          "x": 40,
+          "y": 30
+        },
+        "weapon-grip": {
+          "x": 41,
+          "y": 30
+        },
+        "weapon-tip": {
+          "x": 53,
+          "y": 23
+        },
+        "foot-left": {
+          "x": 29,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 33,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_walk_00.png": {
+      "frame": {
+        "x": 0,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "walk",
+      "index": 0,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 54
+        },
+        "head": {
+          "x": 31,
+          "y": 23
+        },
+        "chest": {
+          "x": 31,
+          "y": 34
+        },
+        "hand-left": {
+          "x": 28,
+          "y": 39
+        },
+        "hand-right": {
+          "x": 40,
+          "y": 29
+        },
+        "weapon-grip": {
+          "x": 41,
+          "y": 29
+        },
+        "weapon-tip": {
+          "x": 54,
+          "y": 22
+        },
+        "foot-left": {
+          "x": 29,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 33,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_walk_01.png": {
+      "frame": {
+        "x": 64,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "walk",
+      "index": 1,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 54
+        },
+        "head": {
+          "x": 31,
+          "y": 24
+        },
+        "chest": {
+          "x": 31,
+          "y": 35
+        },
+        "hand-left": {
+          "x": 30,
+          "y": 40
+        },
+        "hand-right": {
+          "x": 38,
+          "y": 28
+        },
+        "weapon-grip": {
+          "x": 39,
+          "y": 28
+        },
+        "weapon-tip": {
+          "x": 48,
+          "y": 17
+        },
+        "foot-left": {
+          "x": 25,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 52
+        }
+      }
+    },
+    "ember-wraith_walk_02.png": {
+      "frame": {
+        "x": 128,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "walk",
+      "index": 2,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 54
+        },
+        "head": {
+          "x": 31,
+          "y": 25
+        },
+        "chest": {
+          "x": 31,
+          "y": 36
+        },
+        "hand-left": {
+          "x": 31,
+          "y": 40
+        },
+        "hand-right": {
+          "x": 38,
+          "y": 28
+        },
+        "weapon-grip": {
+          "x": 39,
+          "y": 28
+        },
+        "weapon-tip": {
+          "x": 46,
+          "y": 15
+        },
+        "foot-left": {
+          "x": 24,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 38,
+          "y": 51
+        }
+      }
+    },
+    "ember-wraith_walk_03.png": {
+      "frame": {
+        "x": 192,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "walk",
+      "index": 3,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 54
+        },
+        "head": {
+          "x": 31,
+          "y": 24
+        },
+        "chest": {
+          "x": 31,
+          "y": 35
+        },
+        "hand-left": {
+          "x": 30,
+          "y": 40
+        },
+        "hand-right": {
+          "x": 38,
+          "y": 28
+        },
+        "weapon-grip": {
+          "x": 39,
+          "y": 28
+        },
+        "weapon-tip": {
+          "x": 48,
+          "y": 17
+        },
+        "foot-left": {
+          "x": 25,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 52
+        }
+      }
+    },
+    "ember-wraith_walk_04.png": {
+      "frame": {
+        "x": 256,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "walk",
+      "index": 4,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 54
+        },
+        "head": {
+          "x": 31,
+          "y": 23
+        },
+        "chest": {
+          "x": 31,
+          "y": 34
+        },
+        "hand-left": {
+          "x": 28,
+          "y": 39
+        },
+        "hand-right": {
+          "x": 40,
+          "y": 29
+        },
+        "weapon-grip": {
+          "x": 41,
+          "y": 29
+        },
+        "weapon-tip": {
+          "x": 54,
+          "y": 22
+        },
+        "foot-left": {
+          "x": 29,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 33,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_walk_05.png": {
+      "frame": {
+        "x": 320,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "walk",
+      "index": 5,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 54
+        },
+        "head": {
+          "x": 31,
+          "y": 24
+        },
+        "chest": {
+          "x": 31,
+          "y": 35
+        },
+        "hand-left": {
+          "x": 26,
+          "y": 40
+        },
+        "hand-right": {
+          "x": 40,
+          "y": 33
+        },
+        "weapon-grip": {
+          "x": 41,
+          "y": 33
+        },
+        "weapon-tip": {
+          "x": 55,
+          "y": 32
+        },
+        "foot-left": {
+          "x": 33,
+          "y": 52
+        },
+        "foot-right": {
+          "x": 29,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_walk_06.png": {
+      "frame": {
+        "x": 384,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "walk",
+      "index": 6,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 54
+        },
+        "head": {
+          "x": 31,
+          "y": 25
+        },
+        "chest": {
+          "x": 31,
+          "y": 36
+        },
+        "hand-left": {
+          "x": 25,
+          "y": 40
+        },
+        "hand-right": {
+          "x": 40,
+          "y": 35
+        },
+        "weapon-grip": {
+          "x": 41,
+          "y": 35
+        },
+        "weapon-tip": {
+          "x": 55,
+          "y": 36
+        },
+        "foot-left": {
+          "x": 34,
+          "y": 51
+        },
+        "foot-right": {
+          "x": 28,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_walk_07.png": {
+      "frame": {
+        "x": 448,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "walk",
+      "index": 7,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 54
+        },
+        "head": {
+          "x": 31,
+          "y": 24
+        },
+        "chest": {
+          "x": 31,
+          "y": 35
+        },
+        "hand-left": {
+          "x": 26,
+          "y": 40
+        },
+        "hand-right": {
+          "x": 40,
+          "y": 33
+        },
+        "weapon-grip": {
+          "x": 41,
+          "y": 33
+        },
+        "weapon-tip": {
+          "x": 55,
+          "y": 32
+        },
+        "foot-left": {
+          "x": 33,
+          "y": 52
+        },
+        "foot-right": {
+          "x": 29,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_attack_00.png": {
+      "frame": {
+        "x": 0,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "attack",
+      "index": 0,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 54
+        },
+        "head": {
+          "x": 31,
+          "y": 25
+        },
+        "chest": {
+          "x": 31,
+          "y": 36
+        },
+        "hand-left": {
+          "x": 27,
+          "y": 41
+        },
+        "hand-right": {
+          "x": 39,
+          "y": 30
+        },
+        "weapon-grip": {
+          "x": 40,
+          "y": 30
+        },
+        "weapon-tip": {
+          "x": 51,
+          "y": 21
+        },
+        "foot-left": {
+          "x": 29,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 33,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_attack_01.png": {
+      "frame": {
+        "x": 64,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "attack",
+      "index": 1,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 54
+        },
+        "head": {
+          "x": 31,
+          "y": 25
+        },
+        "chest": {
+          "x": 31,
+          "y": 36
+        },
+        "hand-left": {
+          "x": 27,
+          "y": 41
+        },
+        "hand-right": {
+          "x": 36,
+          "y": 27
+        },
+        "weapon-grip": {
+          "x": 37,
+          "y": 27
+        },
+        "weapon-tip": {
+          "x": 40,
+          "y": 13
+        },
+        "foot-left": {
+          "x": 30,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 32,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_attack_02.png": {
+      "frame": {
+        "x": 128,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "attack",
+      "index": 2,
+      "sockets": {
+        "root": {
+          "x": 30,
+          "y": 54
+        },
+        "head": {
+          "x": 29,
+          "y": 25
+        },
+        "chest": {
+          "x": 30,
+          "y": 36
+        },
+        "hand-left": {
+          "x": 26,
+          "y": 41
+        },
+        "hand-right": {
+          "x": 30,
+          "y": 26
+        },
+        "weapon-grip": {
+          "x": 31,
+          "y": 26
+        },
+        "weapon-tip": {
+          "x": 25,
+          "y": 12
+        },
+        "foot-left": {
+          "x": 30,
+          "y": 53
+        },
+        "foot-right": {
+          "x": 30,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_attack_03.png": {
+      "frame": {
+        "x": 192,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "attack",
+      "index": 3,
+      "sockets": {
+        "root": {
+          "x": 30,
+          "y": 54
+        },
+        "head": {
+          "x": 29,
+          "y": 25
+        },
+        "chest": {
+          "x": 30,
+          "y": 36
+        },
+        "hand-left": {
+          "x": 26,
+          "y": 41
+        },
+        "hand-right": {
+          "x": 36,
+          "y": 27
+        },
+        "weapon-grip": {
+          "x": 37,
+          "y": 27
+        },
+        "weapon-tip": {
+          "x": 42,
+          "y": 13
+        },
+        "foot-left": {
+          "x": 29,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 31,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_attack_04.png": {
+      "frame": {
+        "x": 256,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "attack",
+      "index": 4,
+      "sockets": {
+        "root": {
+          "x": 32,
+          "y": 54
+        },
+        "head": {
+          "x": 33,
+          "y": 25
+        },
+        "chest": {
+          "x": 32,
+          "y": 36
+        },
+        "hand-left": {
+          "x": 28,
+          "y": 41
+        },
+        "hand-right": {
+          "x": 41,
+          "y": 35
+        },
+        "weapon-grip": {
+          "x": 42,
+          "y": 35
+        },
+        "weapon-tip": {
+          "x": 56,
+          "y": 38
+        },
+        "foot-left": {
+          "x": 28,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 36,
+          "y": 53
+        }
+      }
+    },
+    "ember-wraith_attack_05.png": {
+      "frame": {
+        "x": 320,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "attack",
+      "index": 5,
+      "sockets": {
+        "root": {
+          "x": 33,
+          "y": 54
+        },
+        "head": {
+          "x": 35,
+          "y": 25
+        },
+        "chest": {
+          "x": 33,
+          "y": 36
+        },
+        "hand-left": {
+          "x": 29,
+          "y": 41
+        },
+        "hand-right": {
+          "x": 41,
+          "y": 37
+        },
+        "weapon-grip": {
+          "x": 42,
+          "y": 37
+        },
+        "weapon-tip": {
+          "x": 55,
+          "y": 44
+        },
+        "foot-left": {
+          "x": 27,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 39,
+          "y": 52
+        }
+      }
+    },
+    "ember-wraith_attack_06.png": {
+      "frame": {
+        "x": 384,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "attack",
+      "index": 6,
+      "sockets": {
+        "root": {
+          "x": 32,
+          "y": 54
+        },
+        "head": {
+          "x": 33,
+          "y": 25
+        },
+        "chest": {
+          "x": 32,
+          "y": 36
+        },
+        "hand-left": {
+          "x": 28,
+          "y": 41
+        },
+        "hand-right": {
+          "x": 41,
+          "y": 35
+        },
+        "weapon-grip": {
+          "x": 42,
+          "y": 35
+        },
+        "weapon-tip": {
+          "x": 56,
+          "y": 38
+        },
+        "foot-left": {
+          "x": 27,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 37,
+          "y": 52
+        }
+      }
+    },
+    "ember-wraith_attack_07.png": {
+      "frame": {
+        "x": 448,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "attack",
+      "index": 7,
+      "sockets": {
+        "root": {
+          "x": 32,
+          "y": 54
+        },
+        "head": {
+          "x": 33,
+          "y": 25
+        },
+        "chest": {
+          "x": 32,
+          "y": 36
+        },
+        "hand-left": {
+          "x": 28,
+          "y": 41
+        },
+        "hand-right": {
+          "x": 41,
+          "y": 33
+        },
+        "weapon-grip": {
+          "x": 42,
+          "y": 33
+        },
+        "weapon-tip": {
+          "x": 56,
+          "y": 31
+        },
+        "foot-left": {
+          "x": 28,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 36,
+          "y": 53
+        }
+      }
+    },
+    "ember-wraith_hurt_00.png": {
+      "frame": {
+        "x": 0,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "hurt",
+      "index": 0,
+      "sockets": {
+        "root": {
+          "x": 31,
+          "y": 54
+        },
+        "head": {
+          "x": 31,
+          "y": 25
+        },
+        "chest": {
+          "x": 31,
+          "y": 36
+        },
+        "hand-left": {
+          "x": 27,
+          "y": 41
+        },
+        "hand-right": {
+          "x": 39,
+          "y": 30
+        },
+        "weapon-grip": {
+          "x": 40,
+          "y": 30
+        },
+        "weapon-tip": {
+          "x": 51,
+          "y": 21
+        },
+        "foot-left": {
+          "x": 29,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 33,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_hurt_01.png": {
+      "frame": {
+        "x": 64,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "hurt",
+      "index": 1,
+      "sockets": {
+        "root": {
+          "x": 30,
+          "y": 54
+        },
+        "head": {
+          "x": 29,
+          "y": 25
+        },
+        "chest": {
+          "x": 30,
+          "y": 36
+        },
+        "hand-left": {
+          "x": 26,
+          "y": 41
+        },
+        "hand-right": {
+          "x": 37,
+          "y": 28
+        },
+        "weapon-grip": {
+          "x": 38,
+          "y": 28
+        },
+        "weapon-tip": {
+          "x": 46,
+          "y": 16
+        },
+        "foot-left": {
+          "x": 28,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 32,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_hurt_02.png": {
+      "frame": {
+        "x": 128,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "hurt",
+      "index": 2,
+      "sockets": {
+        "root": {
+          "x": 30,
+          "y": 54
+        },
+        "head": {
+          "x": 29,
+          "y": 26
+        },
+        "chest": {
+          "x": 30,
+          "y": 37
+        },
+        "hand-left": {
+          "x": 26,
+          "y": 42
+        },
+        "hand-right": {
+          "x": 36,
+          "y": 28
+        },
+        "weapon-grip": {
+          "x": 37,
+          "y": 28
+        },
+        "weapon-tip": {
+          "x": 42,
+          "y": 14
+        },
+        "foot-left": {
+          "x": 28,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 32,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_hurt_03.png": {
+      "frame": {
+        "x": 192,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "hurt",
+      "index": 3,
+      "sockets": {
+        "root": {
+          "x": 30,
+          "y": 54
+        },
+        "head": {
+          "x": 29,
+          "y": 26
+        },
+        "chest": {
+          "x": 30,
+          "y": 37
+        },
+        "hand-left": {
+          "x": 26,
+          "y": 42
+        },
+        "hand-right": {
+          "x": 35,
+          "y": 28
+        },
+        "weapon-grip": {
+          "x": 36,
+          "y": 28
+        },
+        "weapon-tip": {
+          "x": 39,
+          "y": 14
+        },
+        "foot-left": {
+          "x": 28,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 32,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_hurt_04.png": {
+      "frame": {
+        "x": 256,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "hurt",
+      "index": 4,
+      "sockets": {
+        "root": {
+          "x": 30,
+          "y": 54
+        },
+        "head": {
+          "x": 29,
+          "y": 26
+        },
+        "chest": {
+          "x": 30,
+          "y": 37
+        },
+        "hand-left": {
+          "x": 26,
+          "y": 42
+        },
+        "hand-right": {
+          "x": 35,
+          "y": 27
+        },
+        "weapon-grip": {
+          "x": 36,
+          "y": 27
+        },
+        "weapon-tip": {
+          "x": 38,
+          "y": 12
+        },
+        "foot-left": {
+          "x": 28,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 32,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_hurt_05.png": {
+      "frame": {
+        "x": 320,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "hurt",
+      "index": 5,
+      "sockets": {
+        "root": {
+          "x": 30,
+          "y": 54
+        },
+        "head": {
+          "x": 29,
+          "y": 26
+        },
+        "chest": {
+          "x": 30,
+          "y": 37
+        },
+        "hand-left": {
+          "x": 26,
+          "y": 42
+        },
+        "hand-right": {
+          "x": 35,
+          "y": 28
+        },
+        "weapon-grip": {
+          "x": 36,
+          "y": 28
+        },
+        "weapon-tip": {
+          "x": 39,
+          "y": 14
+        },
+        "foot-left": {
+          "x": 28,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 32,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_hurt_06.png": {
+      "frame": {
+        "x": 384,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "hurt",
+      "index": 6,
+      "sockets": {
+        "root": {
+          "x": 30,
+          "y": 54
+        },
+        "head": {
+          "x": 29,
+          "y": 26
+        },
+        "chest": {
+          "x": 30,
+          "y": 37
+        },
+        "hand-left": {
+          "x": 26,
+          "y": 42
+        },
+        "hand-right": {
+          "x": 36,
+          "y": 28
+        },
+        "weapon-grip": {
+          "x": 37,
+          "y": 28
+        },
+        "weapon-tip": {
+          "x": 42,
+          "y": 14
+        },
+        "foot-left": {
+          "x": 28,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 32,
+          "y": 54
+        }
+      }
+    },
+    "ember-wraith_hurt_07.png": {
+      "frame": {
+        "x": 448,
+        "y": 192,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 83,
+      "clip": "hurt",
+      "index": 7,
+      "sockets": {
+        "root": {
+          "x": 30,
+          "y": 54
+        },
+        "head": {
+          "x": 29,
+          "y": 25
+        },
+        "chest": {
+          "x": 30,
+          "y": 36
+        },
+        "hand-left": {
+          "x": 26,
+          "y": 41
+        },
+        "hand-right": {
+          "x": 37,
+          "y": 28
+        },
+        "weapon-grip": {
+          "x": 38,
+          "y": 28
+        },
+        "weapon-tip": {
+          "x": 46,
+          "y": 16
+        },
+        "foot-left": {
+          "x": 28,
+          "y": 54
+        },
+        "foot-right": {
+          "x": 32,
+          "y": 54
+        }
+      }
+    }
+  },
+  "meta": {
+    "app": "OpenGameKit (@opengamekit/sprites)",
+    "version": "0.1.0",
+    "assetId": "opensprite:character/ember-wraith",
+    "image": "ember-wraith-sheet.png",
+    "size": {
+      "w": 512,
+      "h": 256
+    },
+    "frameSize": {
+      "w": 64,
+      "h": 64
+    },
+    "fps": 12,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.85
+    },
+    "sockets": [
+      "root",
+      "head",
+      "chest",
+      "hand-left",
+      "hand-right",
+      "weapon-grip",
+      "weapon-tip",
+      "foot-left",
+      "foot-right"
+    ],
+    "frameTags": [
+      {
+        "name": "idle",
+        "from": 0,
+        "to": 7,
+        "direction": "forward"
+      },
+      {
+        "name": "walk",
+        "from": 8,
+        "to": 15,
+        "direction": "forward"
+      },
+      {
+        "name": "attack",
+        "from": 16,
+        "to": 23,
+        "direction": "forward"
+      },
+      {
+        "name": "hurt",
+        "from": 24,
+        "to": 31,
+        "direction": "forward"
+      }
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "name": "opengamekit",
+  "version": "0.1.0",
+  "description": "OpenGameKit — Describe your game. Generate its assets. Open-source game development tools for humans and AI agents.",
+  "author": {
+    "name": "Selim.py",
+    "url": "https://x.com/SelimPy"
+  },
+  "license": "MIT",
+  "type": "module",
+  "private": true,
+  "bin": {
+    "ogk": "./bin/ogk.mjs"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "node scripts/serve.ts",
+    "serve": "node scripts/serve.ts",
+    "build": "node scripts/build-vercel.ts",
+    "build:vercel": "node scripts/build-vercel.ts",
+    "ogk": "node packages/cli/src/index.ts",
+    "mcp": "node packages/mcp/src/index.ts",
+    "build:examples": "node packages/cli/src/index.ts build examples/ashen-keep/gamekit.json",
+    "test": "node --test tests/*.test.ts"
+  }
+}

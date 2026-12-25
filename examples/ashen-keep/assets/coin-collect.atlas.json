@@ -1,0 +1,172 @@
+{
+  "frames": {
+    "coin-collect_00.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 42,
+      "phase": 0.05,
+      "anchor": {
+        "x": 32,
+        "y": 32
+      }
+    },
+    "coin-collect_01.png": {
+      "frame": {
+        "x": 64,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 42,
+      "phase": 0.15,
+      "anchor": {
+        "x": 32,
+        "y": 32
+      }
+    },
+    "coin-collect_02.png": {
+      "frame": {
+        "x": 128,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 42,
+      "phase": 0.25,
+      "anchor": {
+        "x": 32,
+        "y": 32
+      }
+    },
+    "coin-collect_03.png": {
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 42,
+      "phase": 0.35,
+      "anchor": {
+        "x": 32,
+        "y": 32
+      }
+    },
+    "coin-collect_04.png": {
+      "frame": {
+        "x": 0,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 42,
+      "phase": 0.45,
+      "anchor": {
+        "x": 32,
+        "y": 32
+      }
+    },
+    "coin-collect_05.png": {
+      "frame": {
+        "x": 64,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 42,
+      "phase": 0.55,
+      "anchor": {
+        "x": 32,
+        "y": 32
+      }
+    },
+    "coin-collect_06.png": {
+      "frame": {
+        "x": 128,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 42,
+      "phase": 0.65,
+      "anchor": {
+        "x": 32,
+        "y": 32
+      }
+    },
+    "coin-collect_07.png": {
+      "frame": {
+        "x": 192,
+        "y": 64,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 42,
+      "phase": 0.75,
+      "anchor": {
+        "x": 32,
+        "y": 32
+      }
+    },
+    "coin-collect_08.png": {
+      "frame": {
+        "x": 0,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 42,
+      "phase": 0.85,
+      "anchor": {
+        "x": 32,
+        "y": 32
+      }
+    },
+    "coin-collect_09.png": {
+      "frame": {
+        "x": 64,
+        "y": 128,
+        "w": 64,
+        "h": 64
+      },
+      "duration": 42,
+      "phase": 0.95,
+      "anchor": {
+        "x": 32,
+        "y": 32
+      }
+    }
+  },
+  "meta": {
+    "app": "OpenGameKit (@opengamekit/fx)",
+    "version": "0.1.0",
+    "assetId": "openfx:ui/coin-collect",
+    "image": "coin-collect.png",
+    "size": {
+      "w": 256,
+      "h": 192
+    },
+    "frameSize": {
+      "w": 64,
+      "h": 64
+    },
+    "fps": 24,
+    "contactFrame": 3,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "frameTags": [
+      {
+        "name": "coin-collect",
+        "from": 0,
+        "to": 9,
+        "direction": "forward"
+      }
+    ]
+  }
+}

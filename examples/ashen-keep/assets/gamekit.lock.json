@@ -1,0 +1,138 @@
+{
+  "name": "Ashen Keep",
+  "recipeVersion": 1,
+  "opengamekitVersion": "0.1.0",
+  "engine": "canvas",
+  "style": "duskward",
+  "seed": 8421,
+  "assets": [
+    {
+      "id": "world",
+      "assetId": "opentile:level/platformer",
+      "kind": "level",
+      "style": "duskward",
+      "seed": "8421:world",
+      "version": "1.0.0"
+    },
+    {
+      "id": "hero",
+      "assetId": "opensprite:character/onyx",
+      "kind": "sprite",
+      "style": "duskward",
+      "seed": "8421:hero",
+      "version": "1.0.0"
+    },
+    {
+      "id": "companion-sky",
+      "assetId": "opensprite:character/sky",
+      "kind": "sprite",
+      "style": "duskward",
+      "seed": "8421:companion-sky",
+      "version": "1.0.0"
+    },
+    {
+      "id": "enemy-fox",
+      "assetId": "opensprite:character/fox",
+      "kind": "sprite",
+      "style": "duskward",
+      "seed": "8421:enemy-fox",
+      "version": "1.0.0"
+    },
+    {
+      "id": "weapon",
+      "assetId": "openfx:armory/winter-oath",
+      "kind": "fx",
+      "style": "duskward",
+      "seed": "8421:weapon",
+      "version": "1.0.0"
+    },
+    {
+      "id": "attack",
+      "assetId": "openfx:attack/samurai-slash",
+      "kind": "fx",
+      "style": "duskward",
+      "seed": "8421:attack",
+      "version": "1.0.0"
+    },
+    {
+      "id": "hit",
+      "assetId": "openfx:astral/solar-flare",
+      "kind": "fx",
+      "style": "duskward",
+      "seed": "8421:hit",
+      "version": "1.0.0"
+    },
+    {
+      "id": "coin-fx",
+      "assetId": "openfx:ui/coin-collect",
+      "kind": "fx",
+      "style": "duskward",
+      "seed": "8421:coin-fx",
+      "version": "1.0.0"
+    },
+    {
+      "id": "health",
+      "assetId": "openfx:hud/health-bar",
+      "kind": "fx",
+      "style": "duskward",
+      "seed": "8421:health",
+      "version": "1.0.0"
+    },
+    {
+      "id": "inventory",
+      "assetId": "openfx:screen/guild-satchel",
+      "kind": "fx",
+      "style": "duskward",
+      "seed": "8421:inventory",
+      "version": "1.0.0"
+    },
+    {
+      "id": "swing",
+      "assetId": "opensfx:combat/moonblade",
+      "kind": "sfx",
+      "style": "duskward",
+      "seed": "8421:swing",
+      "version": "1.0.0"
+    },
+    {
+      "id": "impact",
+      "assetId": "opensfx:combat/heavy-crit",
+      "kind": "sfx",
+      "style": "duskward",
+      "seed": "8421:impact",
+      "version": "1.0.0"
+    },
+    {
+      "id": "jump",
+      "assetId": "opensfx:movement/cloud-hop",
+      "kind": "sfx",
+      "style": "duskward",
+      "seed": "8421:jump",
+      "version": "1.0.0"
+    },
+    {
+      "id": "footstep",
+      "assetId": "opensfx:movement/stone-step",
+      "kind": "sfx",
+      "style": "duskward",
+      "seed": "8421:footstep",
+      "version": "1.0.0"
+    },
+    {
+      "id": "coin-sfx",
+      "assetId": "opensfx:pickups/star-coin",
+      "kind": "sfx",
+      "style": "duskward",
+      "seed": "8421:coin-sfx",
+      "version": "1.0.0"
+    },
+    {
+      "id": "menu-sfx",
+      "assetId": "opensfx:interface/menu-open",
+      "kind": "sfx",
+      "style": "duskward",
+      "seed": "8421:menu-sfx",
+      "version": "1.0.0"
+    }
+  ]
+}

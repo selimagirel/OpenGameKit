@@ -1,0 +1,17 @@
+# OS & Editor metadata
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+
+# Raw upstream source zip archives in workspace root
+OpenFX-main.zip
+OpenSFX-main.zip
+OpenSprite-main.zip
+OpenTile-main.zip
+
+# Generated static deployment outputs & temporary test folders
+dist-vercel/
+opengamekit-vercel.zip
+tmp-test/

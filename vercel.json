@@ -1,0 +1,5 @@
+{
+  "buildCommand": "node scripts/build-vercel.ts",
+  "outputDirectory": "dist-vercel",
+  "installCommand": "echo 'Zero external npm packages required'"
+}

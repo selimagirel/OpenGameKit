@@ -1,0 +1,172 @@
+{
+  "frames": {
+    "solar-flare_00.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "duration": 42,
+      "phase": 0.05,
+      "anchor": {
+        "x": 48,
+        "y": 48
+      }
+    },
+    "solar-flare_01.png": {
+      "frame": {
+        "x": 96,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "duration": 42,
+      "phase": 0.15,
+      "anchor": {
+        "x": 48,
+        "y": 48
+      }
+    },
+    "solar-flare_02.png": {
+      "frame": {
+        "x": 192,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "duration": 42,
+      "phase": 0.25,
+      "anchor": {
+        "x": 48,
+        "y": 48
+      }
+    },
+    "solar-flare_03.png": {
+      "frame": {
+        "x": 288,
+        "y": 0,
+        "w": 96,
+        "h": 96
+      },
+      "duration": 42,
+      "phase": 0.35,
+      "anchor": {
+        "x": 48,
+        "y": 48
+      }
+    },
+    "solar-flare_04.png": {
+      "frame": {
+        "x": 0,
+        "y": 96,
+        "w": 96,
+        "h": 96
+      },
+      "duration": 42,
+      "phase": 0.45,
+      "anchor": {
+        "x": 48,
+        "y": 48
+      }
+    },
+    "solar-flare_05.png": {
+      "frame": {
+        "x": 96,
+        "y": 96,
+        "w": 96,
+        "h": 96
+      },
+      "duration": 42,
+      "phase": 0.55,
+      "anchor": {
+        "x": 48,
+        "y": 48
+      }
+    },
+    "solar-flare_06.png": {
+      "frame": {
+        "x": 192,
+        "y": 96,
+        "w": 96,
+        "h": 96
+      },
+      "duration": 42,
+      "phase": 0.65,
+      "anchor": {
+        "x": 48,
+        "y": 48
+      }
+    },
+    "solar-flare_07.png": {
+      "frame": {
+        "x": 288,
+        "y": 96,
+        "w": 96,
+        "h": 96
+      },
+      "duration": 42,
+      "phase": 0.75,
+      "anchor": {
+        "x": 48,
+        "y": 48
+      }
+    },
+    "solar-flare_08.png": {
+      "frame": {
+        "x": 0,
+        "y": 192,
+        "w": 96,
+        "h": 96
+      },
+      "duration": 42,
+      "phase": 0.85,
+      "anchor": {
+        "x": 48,
+        "y": 48
+      }
+    },
+    "solar-flare_09.png": {
+      "frame": {
+        "x": 96,
+        "y": 192,
+        "w": 96,
+        "h": 96
+      },
+      "duration": 42,
+      "phase": 0.95,
+      "anchor": {
+        "x": 48,
+        "y": 48
+      }
+    }
+  },
+  "meta": {
+    "app": "OpenGameKit (@opengamekit/fx)",
+    "version": "0.1.0",
+    "assetId": "openfx:astral/solar-flare",
+    "image": "solar-flare.png",
+    "size": {
+      "w": 384,
+      "h": 288
+    },
+    "frameSize": {
+      "w": 96,
+      "h": 96
+    },
+    "fps": 24,
+    "contactFrame": 4,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "frameTags": [
+      {
+        "name": "solar-flare",
+        "from": 0,
+        "to": 9,
+        "direction": "forward"
+      }
+    ]
+  }
+}

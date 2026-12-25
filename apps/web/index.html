@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>OpenGameKit — Describe your game. Generate its assets.</title>
+  <script>
+    document.documentElement.setAttribute(
+      'data-theme',
+      new URLSearchParams(location.search).get('theme') || localStorage.getItem('ogk-theme') || 'dark'
+    );
+  </script>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <div class="bg-dots"></div>
+  <div class="bg-noise"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand" id="brandHome">
+        <span class="brand-dot"></span>
+        <span>OpenGameKit</span>
+      </div>
+
+      <nav class="nav-dock">
+        <button class="nav-item active" data-view="assets">Assets</button>
+        <button class="nav-item" data-view="skills">Agent Skills</button>
+        <button class="nav-item" data-view="cli">CLI &amp; SDK</button>
+      </nav>
+
+      <div class="topbar-right">
+        <button class="btn btn-sm" id="themeToggleBtn" title="Toggle Dark / Light theme">☀ Light</button>
+        <a class="author-link" href="https://x.com/SelimPy" target="_blank" rel="noopener">Selim.py ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <!-- VIEW 1: ASSETS -->
+    <section id="view-assets">
+      <div class="hero">
+        <div class="shiny-pill">
+          <span class="dot"></span>
+          <span>OpenTile · OpenSprite · OpenFX · OpenSFX</span>
+        </div>
+        <h1>Describe your game.<br />Generate its assets.</h1>
+        <p>Open-source game development tools for humans and AI agents.</p>
+      </div>
+
+      <!-- SPLIT-PANE WORKBENCH SHOWCASE (Two-Column Viewport + Inspector Sidebar) -->
+      <div class="workbench-wrap">
+        <div class="workbench-viewport">
+          <div class="viewport-topbar">
+            <span class="viewport-title">
+              <span class="viewport-dot"></span>
+              <span id="showcaseName">Samurai Slash</span>
+            </span>
+            <span>Onyx · 192×128 · 24 FPS</span>
+          </div>
+          <div class="viewport-stage">
+            <canvas id="onyxCanvas" width="192" height="128"></canvas>
+          </div>
+        </div>
+
+        <aside class="workbench-inspector">
+          <div class="inspector-group">
+            <div class="inspector-label">
+              <span>Effect Preset</span>
+              <span>OpenFX</span>
+            </div>
+            <div class="effect-grid" id="onyxPresetBar">
+              <button class="btn btn-sm is-active" data-fx="10">Samurai Slash</button>
+              <button class="btn btn-sm" data-fx="12">Sword Slash</button>
+              <button class="btn btn-sm" data-fx="18">Dash Strike</button>
+              <button class="btn btn-sm" data-fx="16">Fireball</button>
+              <button class="btn btn-sm" data-fx="14">Ground Pound</button>
+              <button class="btn btn-sm" data-fx="15">Arrow Shot</button>
+            </div>
+          </div>
+
+          <div class="inspector-group">
+            <div class="inspector-label">
+              <span>Agent Integration Prompt</span>
+              <span>One-Click Copy</span>
+            </div>
+            <p class="agent-quote" id="showcasePrompt">
+              Add this OpenFX Samurai Slash effect to my existing player attack. Match my character's pixel scale and current color palette. Attach the trail to the sword tip, synchronize it with the attack animation, generate a matching OpenSFX swing sound, and preserve my existing combat logic. Test the result in-game.
+            </p>
+          </div>
+
+          <div class="inspector-actions">
+            <button class="btn btn-sm" id="showcaseCustomize">Customize</button>
+            <button class="btn btn-sm" id="showcaseDownload">Download</button>
+            <button class="btn btn-sm btn-accent" id="showcaseAgent">Use with Agent</button>
+          </div>
+        </aside>
+      </div>
+
+      <!-- CLEAN FILTER & SEARCH BAR -->
+      <div class="toolbar">
+        <div class="segmented" id="categoryBar"></div>
+        <div class="toolbar-right">
+          <select id="styleSelect" class="style-select" title="Palette style">
+            <option value="original">Original Palette</option>
+          </select>
+          <input id="searchInput" class="search-input" type="search" placeholder="Search assets..." />
+        </div>
+      </div>
+
+      <!-- SPACIOUS ASSET GRID -->
+      <div class="grid" id="assetGrid"></div>
+    </section>
+
+    <!-- VIEW 2: AGENT SKILLS -->
+    <section id="view-skills" style="display:none">
+      <div class="hero" style="margin-bottom:32px">
+        <h1>Installable AI Agent Skills</h1>
+        <p>Equip Codex, Claude Code, Cursor, or any MCP agent to generate, validate, and integrate assets deterministically.</p>
+      </div>
+
+      <div class="clean-section">
+        <div class="clean-panel">
+          <h3>1. Install Skills in One Command</h3>
+          <p>Copies all 7 verified <code>SKILL.md</code> skills (orchestrator, FX, SFX, Tiles, Sprites, UI, and Engine Integration):</p>
+          <pre class="terminal">node bin/ogk.mjs skills install --target agents    # .agents/skills
+node bin/ogk.mjs skills install --target codex     # ~/.codex/skills
+node bin/ogk.mjs skills install --target claude    # ~/.claude/skills
+node bin/ogk.mjs skills install --target cursor    # .cursor/skills</pre>
+        </div>
+
+        <div class="clean-panel">
+          <h3>2. Example Agent Prompt</h3>
+          <p>Click <strong>Use with Agent</strong> on any asset card to copy a contextual prompt ready to paste into your coding agent:</p>
+          <p class="agent-quote">Add this OpenFX Samurai Slash effect to my existing player attack. Match my character's pixel scale and current color palette. Attach the trail to the sword tip, synchronize it with the attack animation, generate a matching OpenSFX swing sound, and preserve my existing combat logic. Test the result in-game.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: CLI & SDK -->
+    <section id="view-cli" style="display:none">
+      <div class="hero" style="margin-bottom:32px">
+        <h1>Deterministic CLI &amp; SDK</h1>
+        <p>Same pixel-exact engines across browser studios, terminal commands, and reproducible <code>gamekit.json</code> recipes.</p>
+      </div>
+
+      <div class="clean-section">
+        <div class="clean-panel">
+          <h3>CLI Quick Start (<code>ogk</code>)</h3>
+          <p>Works offline out of the box with Node.js 22.12+ — zero cloud accounts or API keys.</p>
+          <pre class="terminal">node bin/ogk.mjs search "sword slash"
+node bin/ogk.mjs inspect openfx:attack/samurai-slash
+node bin/ogk.mjs generate openfx:attack/samurai-slash --style duskward --output ./assets/fx
+node bin/ogk.mjs generate opentile:terrain/one-bit-crypt --output ./assets/world
+node bin/ogk.mjs variations opensfx:movement/stone-step --count 6 --seed 42 --output ./assets/audio</pre>
+        </div>
+
+        <div class="clean-panel">
+          <h3>Original Standalone Editors</h3>
+          <p>All four tools remain independently usable at any time:</p>
+          <div style="display:flex;flex-wrap:wrap;gap:10px">
+            <a class="btn" href="/editors/openfx/" target="_blank">OpenFX Studio ↗</a>
+            <a class="btn" href="/editors/opensfx/" target="_blank">OpenSFX Studio ↗</a>
+            <a class="btn" href="/editors/opensprite/" target="_blank">OpenSprite Studio ↗</a>
+            <a class="btn" href="/editors/opentile/" target="_blank">OpenTile Studio ↗</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CLEAN "USE WITH AGENT" MODAL -->
+  <div class="backdrop" id="agentModal">
+    <div class="modal">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px">
+        <div>
+          <div style="font-size:16px;font-weight:650" id="modalAssetName">Samurai Slash</div>
+          <div style="font-size:12px;color:var(--muted);font-family:var(--mono)" id="modalAssetId">openfx:attack/samurai-slash</div>
+        </div>
+        <button class="btn btn-sm" id="modalCloseBtn">✕</button>
+      </div>
+
+      <div style="font-size:12px;color:var(--muted);margin-bottom:6px">Prompt for your AI Agent</div>
+      <div class="agent-quote" id="modalPromptText" style="font-size:13.5px"></div>
+
+      <div style="font-size:12px;color:var(--muted);margin:14px 0 6px">Reproducible CLI Command</div>
+      <pre class="terminal" id="modalCliText" style="font-size:12px;padding:10px 12px"></pre>
+
+      <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;justify-content:flex-end">
+        <button class="btn" id="modalCustomizeBtn">Customize</button>
+        <button class="btn" id="modalDownloadBtn">Download</button>
+        <button class="btn btn-solid" id="modalCopyBtn">Copy Prompt</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- STUDIO DRAWER FOR "CUSTOMIZE" -->
+  <div class="backdrop" id="studioBackdrop">
+    <div class="modal studio-modal">
+      <div class="studio-bar">
+        <span style="font-weight:620;font-size:13.5px" id="studioTitle">Studio</span>
+        <div style="display:flex;gap:8px">
+          <a class="btn btn-sm" id="studioExternal" href="#" target="_blank" rel="noopener">Open in Tab ↗</a>
+          <button class="btn btn-sm" id="studioClose">Done</button>
+        </div>
+      </div>
+      <iframe id="studioFrame" style="flex:1;width:100%;border:none;background:#050507" title="Editor"></iframe>
+    </div>
+  </div>
+
+  <div class="toast" id="toast"></div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

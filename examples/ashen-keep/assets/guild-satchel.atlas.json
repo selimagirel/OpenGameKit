@@ -1,0 +1,46 @@
+{
+  "frames": {
+    "guild-satchel_00.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 320,
+        "h": 180
+      },
+      "duration": 83,
+      "phase": 0.75,
+      "anchor": {
+        "x": 160,
+        "y": 90
+      }
+    }
+  },
+  "meta": {
+    "app": "OpenGameKit (@opengamekit/fx)",
+    "version": "0.1.0",
+    "assetId": "openfx:screen/guild-satchel",
+    "image": "guild-satchel.png",
+    "size": {
+      "w": 320,
+      "h": 180
+    },
+    "frameSize": {
+      "w": 320,
+      "h": 180
+    },
+    "fps": 12,
+    "contactFrame": 0,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "frameTags": [
+      {
+        "name": "guild-satchel",
+        "from": 0,
+        "to": 0,
+        "direction": "forward"
+      }
+    ]
+  }
+}

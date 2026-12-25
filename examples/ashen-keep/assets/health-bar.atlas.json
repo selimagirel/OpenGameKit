@@ -1,0 +1,88 @@
+{
+  "frames": {
+    "health-bar_00.png": {
+      "frame": {
+        "x": 0,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "duration": 42,
+      "phase": 0.125,
+      "anchor": {
+        "x": 64,
+        "y": 64
+      }
+    },
+    "health-bar_01.png": {
+      "frame": {
+        "x": 128,
+        "y": 0,
+        "w": 128,
+        "h": 128
+      },
+      "duration": 42,
+      "phase": 0.375,
+      "anchor": {
+        "x": 64,
+        "y": 64
+      }
+    },
+    "health-bar_02.png": {
+      "frame": {
+        "x": 0,
+        "y": 128,
+        "w": 128,
+        "h": 128
+      },
+      "duration": 42,
+      "phase": 0.625,
+      "anchor": {
+        "x": 64,
+        "y": 64
+      }
+    },
+    "health-bar_03.png": {
+      "frame": {
+        "x": 128,
+        "y": 128,
+        "w": 128,
+        "h": 128
+      },
+      "duration": 42,
+      "phase": 0.875,
+      "anchor": {
+        "x": 64,
+        "y": 64
+      }
+    }
+  },
+  "meta": {
+    "app": "OpenGameKit (@opengamekit/fx)",
+    "version": "0.1.0",
+    "assetId": "openfx:hud/health-bar",
+    "image": "health-bar.png",
+    "size": {
+      "w": 256,
+      "h": 256
+    },
+    "frameSize": {
+      "w": 128,
+      "h": 128
+    },
+    "fps": 24,
+    "contactFrame": 2,
+    "pivot": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "frameTags": [
+      {
+        "name": "health-bar",
+        "from": 0,
+        "to": 3,
+        "direction": "forward"
+      }
+    ]
+  }
+}
