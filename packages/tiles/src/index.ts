@@ -1,3 +1,4 @@
+import { tilesetImageName } from './filenames.ts';
 import { installDomCanvasShim, PortableCanvas } from '../../core/src/portable-canvas.ts';
 import { decodePng, encodePng } from '../../core/src/png.ts';
 import { resolveStyle, styleToTileRamp, type GameStyle } from '../../styles/src/index.ts';
@@ -113,7 +114,7 @@ export function generateTileset(opts: TilesetGenerateOptions = {}): GeneratedTil
 
   const godotTres = [
     `[gd_resource type="TileSet" load_steps=3 format=3]`,
-    `[ext_resource type="Texture2D" path="res://tiles.png" id="1"]`,
+    `[ext_resource type="Texture2D" path="${tilesetImageName(asset.slug)}" id="1"]`,
     `[sub_resource type="TileSetAtlasSource" id="Atlas"]`,
     `texture = ExtResource("1")`,
     `texture_region_size = Vector2i(${n}, ${n})`,

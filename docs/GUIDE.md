@@ -62,6 +62,10 @@ node bin/ogk.mjs variations opensfx:movement/stone-step --count 6 --pitch-range 
 ```
 
 ### 3.3 OpenTile — 47-Mask Tilesets, 1-Bit Worlds & Solved Levels
+
+For Godot, keep the exported `.tres` and `-tiles.png` together in the same project folder. For example, `one-bit-crypt.tres` loads `one-bit-crypt-tiles.png` beside it. If an older export asks for `res://tiles.png`, regenerate the export or update the Texture2D path in the old resource to the sibling filename.
+
+
 ```sh
 # Generate a tileset + Godot 4 TileSet (.tres)
 node bin/ogk.mjs generate opentile:terrain/moss-cavern --style mossy-dungeon --tile-size 32 --engine godot --output ./assets/world

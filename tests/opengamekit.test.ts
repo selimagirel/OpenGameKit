@@ -1,6 +1,6 @@
 import { describe, it } from 'node:test';
 import assert from 'node:assert/strict';
-import { mkdtempSync, rmSync, writeFileSync, existsSync } from 'node:fs';
+import { mkdtempSync, rmSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import {
@@ -178,6 +178,28 @@ describe('Deterministic Asset Engines (OpenFX, OpenSFX, OpenTile, OpenSprite)', 
 });
 
 describe('End-to-End Agent Workflow, Exporters, Validator & MCP Security', () => {
+  it('resolves each Godot TileSet texture beside its resource in a shared folder', () => {
+    const tmp = mkdtempSync(join(tmpdir(), 'ogk-tiles-'));
+    try {
+      const output = join(tmp, 'assets', 'world');
+      const assets = ['one-bit-crypt', 'moss-cavern'].map(preset => generateTileset({ preset, seed: '42' }));
+      exportAssets({ assets, engine: 'godot', output });
+      const manifest = JSON.parse(readFileSync(join(output, 'opengamekit.manifest.json'), 'utf8'));
+      for (const [index, asset] of assets.entries()) {
+        const slug = asset.asset.slug;
+        const tres = readFileSync(join(output, `${slug}.tres`), 'utf8');
+        const texture = tres.match(/ext_resource type="Texture2D" path="([^"]+)"/)?.[1];
+        assert.equal(texture, `${slug}-tiles.png`);
+        assert.equal(texture, manifest.assets[index].image);
+        assert.deepEqual(new Uint8Array(readFileSync(join(output, texture))), asset.tilesPng);
+        assert.equal(tres.match(/\/0 = 0$/gm)?.length, asset.tileCount);
+      }
+      assert.equal(assets[0].tileCount, 72);
+    } finally {
+      rmSync(tmp, { recursive: true, force: true });
+    }
+  });
+
   it('completes Milestone 25 end-to-end sword attack integration & multi-engine export', async () => {
     const tmp = mkdtempSync(join(tmpdir(), 'ogk-e2e-'));
     try {

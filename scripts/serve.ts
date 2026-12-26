@@ -1,3 +1,4 @@
+import { tilesetImageName } from '../packages/tiles/src/filenames.ts';
 import { createServer, type IncomingMessage, type ServerResponse } from 'node:http';
 import { readFileSync, existsSync, statSync } from 'node:fs';
 import { dirname, extname, join, normalize, resolve } from 'node:path';
@@ -238,7 +239,7 @@ function buildInMemoryZipForAsset(
     z[`${slug}.wav`] = generated.wavBytes;
     z[`${slug}.opensfx.json`] = strToU8(JSON.stringify(generated.presetJson, null, 2));
   } else if (generated.kind === 'tileset') {
-    z[`${slug}-tiles.png`] = generated.tilesPng;
+    z[tilesetImageName(slug)] = generated.tilesPng;
     z[`${slug}-emissive.png`] = generated.emissivePng;
     z[`${slug}-props.png`] = generated.propsPng;
     z[`${slug}.tres`] = strToU8(generated.godotTres);

@@ -1,3 +1,4 @@
+import { tilesetImageName } from '../../tiles/src/filenames.ts';
 import { mkdirSync, writeFileSync, readdirSync, readFileSync, statSync, existsSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { decodePng } from '../../core/src/png.ts';
@@ -175,7 +176,7 @@ export function exportAssets(opts: ExportOptions): ExportResult {
         sampleRate: item.sampleRate
       });
     } else if (item.kind === 'tileset') {
-      emit(`${slug}-tiles.png`, item.tilesPng);
+      emit(tilesetImageName(slug), item.tilesPng);
       emit(`${slug}-emissive.png`, item.emissivePng);
       emit(`${slug}-props.png`, item.propsPng);
       emit(`${slug}.recipe.json`, JSON.stringify(item.recipe, null, 2));
@@ -186,7 +187,7 @@ export function exportAssets(opts: ExportOptions): ExportResult {
         id: item.asset.id,
         kind: 'tileset',
         slug,
-        image: `${slug}-tiles.png`,
+        image: tilesetImageName(slug),
         props: `${slug}-props.png`,
         tileSize: item.tileSize,
         columns: item.columns,
